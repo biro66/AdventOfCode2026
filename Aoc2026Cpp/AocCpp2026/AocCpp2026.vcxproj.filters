@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="A01.cpp" />
+    <ClCompile Include="Amatrix.cpp" />
+    <ClCompile Include="AocLib.cpp" />
+    <ClCompile Include="matrix.cpp" />
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="Table.cpp" />
+    <ClCompile Include="AocCpp2026.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="A01.h" />
+    <ClInclude Include="Amatrix.h" />
+    <ClInclude Include="AocLib.h" />
+    <ClInclude Include="Header.h" />
+    <ClInclude Include="matrix.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="RelPath.h" />
+    <ClInclude Include="Table.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{14410593-11ca-48b6-84ed-71cd59a3717c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Resources\data01Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data01Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data02Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data02Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data03Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data03Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data04Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data04Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data05Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data05Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data06Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data06Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data06Small2.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data07Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data07Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data08Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data08Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data09Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data09Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data10Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data10Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data11Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data11Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data12Big.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data12Small.txt">
+      <Filter>Resources</Filter>
+    </Text>
+    <Text Include="Resources\data12Small2.txt">
+      <Filter>Resources</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
