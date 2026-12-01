@@ -9,7 +9,7 @@ public:
 private:
     AlgoType algoType;
 
-    vector<int32_t> dials;
+    map<int32_t, int32_t> counter;
     int64_t nSum = 0;
 
 public:

@@ -14,20 +14,9 @@ A01::A01(AlgoType at, vector<string>& lines_) : algoType(at), nSum(0)
             continue;
         }
 
-        int32_t a = (int32_t)std::stoi(s.substr(1));
+        int32_t a = (int32_t)std::stoi(s.substr(0));
 
-        if (s[0] == 'L')
-        {
-            dials.push_back(-a);
-        }
-        else if (s[0] == 'R')
-        {
-            dials.push_back(a);
-        }
-        else
-        {
-            assert(0);
-        }
+        counter[a]++;
     }
 }
 
@@ -49,85 +38,38 @@ void A01::Calc(void)
 
 void A01::CalcA(void)
 {
-    int32_t number = 50;
-    int32_t count = 0;
+    vector<pair<int32_t, int32_t>> order;
 
-    for (int32_t a : dials)
+    for (pair<int32_t, int32_t> p : counter)
     {
-        number += a;
-        while (number < 0)
-        {
-            number += 100;
-        }
-        while (number > 99)
-        {
-            number -= 100;
-        }
-        assert(0 <= number && number <= 100);
-        if (number == 0)
-        {
-            ++count;
-        }
+        order.push_back(make_pair(p.second, p.first));
     }
-    nSum = count;
+    sort(order.begin(), order.end());
+
+    int32_t n = order.size();
+    int32_t a = order[n - 1].second;
+    int32_t b = order[n - 2].second;
+    int32_t c = order[n - 3].second;
+
+    nSum = a * b * c;
 }
 
 void A01::CalcB(void)
 {
-    int32_t number = 50;
-    int32_t count = 0;
+    vector<pair<int32_t, int32_t>> order;
 
-    for (int32_t a : dials)
+    for (pair<int32_t, int32_t> p : counter)
     {
-        if (a > 0)
-        {
-            int32_t b = 100 - number;
-            if( b>0 && b <= a )
-            {
-                a -= b;
-                number = 0;
-                ++count;
-            }
-            if (a >= 100)
-            {
-                count += a / 100;
-                a = a % 100;
-            }
-            number += a;
-            if (number >= 100)
-            {
-                number -= 100;
-                ++count;
-            }
-        }
-        else if ((a < 0))
-        {
-            int32_t b = number;
-            a = -a;
-            if (b>0 && b <= a)
-            {
-                a -= b;
-                number = 0;
-                ++count;
-            }
-            if (a > 0)
-            {
-                count += a / 100;
-                a = a % 100;
-            }
-            number -= a;
-            if (number < 0)
-            {
-                number += 100;
-            }
-        }
-        else
-        {
-            assert(0);
-        }
-        assert(0 <= number && number <= 100);
+        order.push_back(make_pair(p.second, p.first));
     }
-    nSum = count;
+    sort(order.begin(), order.end());
+
+    int32_t n = order.size();
+    int32_t a = order[0].second;
+    int32_t b = order[1].second;
+    int32_t c = order[2].second;
+
+    nSum = a * b * c;
 }
 
 int64_t A01::Get(void)
