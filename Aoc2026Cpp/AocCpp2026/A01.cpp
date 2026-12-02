@@ -1,9 +1,7 @@
 #include "pch.h"
 #include "A01.h"
 
-// 6035: no
-// 6441: high
-// 6855: no
+// 
 
 A01::A01(AlgoType at, vector<string>& lines_) : algoType(at), nSum(0)
 {
@@ -46,10 +44,10 @@ void A01::CalcA(void)
     }
     sort(order.begin(), order.end());
 
-    int32_t n = order.size();
-    int32_t a = order[n - 1].second;
-    int32_t b = order[n - 2].second;
-    int32_t c = order[n - 3].second;
+    size_t n = order.size();
+    int32_t a = order[n - 1u].second;
+    int32_t b = order[n - 2u].second;
+    int32_t c = order[n - 3u].second;
 
     nSum = a * b * c;
 }
@@ -64,10 +62,9 @@ void A01::CalcB(void)
     }
     sort(order.begin(), order.end());
 
-    int32_t n = order.size();
-    int32_t a = order[0].second;
-    int32_t b = order[1].second;
-    int32_t c = order[2].second;
+    int32_t a = order[0u].second;
+    int32_t b = order[1u].second;
+    int32_t c = order[2u].second;
 
     nSum = a * b * c;
 }

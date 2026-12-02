@@ -163,7 +163,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\AocCpp2026\A01.cpp" />
+    <ClCompile Include="..\AocCpp2026\A02.cpp" />
     <ClCompile Include="..\AocCpp2026\AocLib.cpp" />
     <ClCompile Include="..\AocCpp2026\matrix.cpp" />
     <ClCompile Include="Aoc2026Test-1.cpp" />
@@ -175,7 +175,7 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\AocCpp2026\A01.h" />
+    <ClInclude Include="..\AocCpp2026\A02.h" />
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
