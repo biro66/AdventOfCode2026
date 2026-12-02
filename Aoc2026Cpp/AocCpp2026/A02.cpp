@@ -5,13 +5,17 @@
 
 A02::A02(AlgoType at, vector<string>& lines_) : algoType(at), nSum(0)
 {
-    for (string& s : lines_)
+    if (!lines_.empty())
     {
-        for (char& ch : s)
+        for (vector<string>::const_iterator it=lines_.begin(); it != lines_.end(); ++it)
         {
-			robot.push_back(ch);
+            const string& s = *it;
+
+            for (const char& ch : s)
+            {
+				robot.push_back(ch);
+            }
         }
-        break;
     }
 }
 
@@ -25,7 +29,7 @@ void A02::Calc(void)
     {
         CalcA();
     }
-    else
+    else if (algoType == AlgoType::B)
     {
         CalcB();
     }
@@ -41,13 +45,24 @@ static uint8_t distance(char from, char to)
     jFrom = def.find(to);
     if (iFrom < jFrom)
     {
-        ret = jFrom - iFrom;
+        ret = (uint8_t)(jFrom - iFrom);
     }
     else
     {
-		ret = (jFrom + 6u) - iFrom;
+		ret = (uint8_t)((jFrom + 6u) - iFrom);
     }
     return ret;
+}
+
+static bool cmpDistance(char from, char to)
+{
+    string def("rvbgyo");
+    size_t iFrom, jFrom;
+
+    iFrom = def.find(from);
+    jFrom = def.find(to);
+
+    return iFrom < jFrom;
 }
 
 void A02::CalcA(void)
@@ -66,7 +81,18 @@ void A02::CalcA(void)
 
 void A02::CalcB(void)
 {
-    nSum = 1;
+    vector<char> sortedRobot(robot);
+    size_t n = sortedRobot.size();
+    char current = 'r';
+
+    nSum = 0;
+    sort(sortedRobot.begin(), sortedRobot.end(), cmpDistance);
+    for (size_t i = 0; i < n; ++i)
+    {
+        size_t d = distance(current, sortedRobot[i]);
+        current = sortedRobot[i];
+        nSum += d;
+    }
 }
 
 int64_t A02::Get(void)
