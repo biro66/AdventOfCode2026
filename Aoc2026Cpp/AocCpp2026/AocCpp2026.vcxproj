@@ -13,6 +13,7 @@
   <ItemGroup>
     <ClCompile Include="A01.cpp" />
     <ClCompile Include="A02.cpp" />
+    <ClCompile Include="A03.cpp" />
     <ClCompile Include="Amatrix.cpp" />
     <ClCompile Include="AocCpp2026.cpp" />
     <ClCompile Include="AocLib.cpp">
@@ -31,6 +32,7 @@
   <ItemGroup>
     <ClInclude Include="A01.h" />
     <ClInclude Include="A02.h" />
+    <ClInclude Include="A03.h" />
     <ClInclude Include="Amatrix.h" />
     <ClInclude Include="AocLib.h" />
     <ClInclude Include="Header.h" />
