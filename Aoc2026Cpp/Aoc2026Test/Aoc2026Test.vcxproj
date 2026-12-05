@@ -165,9 +165,13 @@
   <ItemGroup>
     <ClCompile Include="..\AocCpp2026\A02.cpp" />
     <ClCompile Include="..\AocCpp2026\A03.cpp" />
+    <ClCompile Include="..\AocCpp2026\A04.cpp" />
+    <ClCompile Include="..\AocCpp2026\A05.cpp" />
     <ClCompile Include="..\AocCpp2026\AocLib.cpp" />
     <ClCompile Include="..\AocCpp2026\matrix.cpp" />
     <ClCompile Include="Aoc2026Test-1.cpp" />
+    <ClCompile Include="Aoc2026Test-4.cpp" />
+    <ClCompile Include="Aoc2026Test-5.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
@@ -178,6 +182,8 @@
   <ItemGroup>
     <ClInclude Include="..\AocCpp2026\A02.h" />
     <ClInclude Include="..\AocCpp2026\A03.h" />
+    <ClInclude Include="..\AocCpp2026\A04.h" />
+    <ClInclude Include="..\AocCpp2026\A05.h" />
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

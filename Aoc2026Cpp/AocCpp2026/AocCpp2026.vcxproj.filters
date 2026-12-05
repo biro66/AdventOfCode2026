@@ -10,6 +10,8 @@
     <ClCompile Include="AocCpp2026.cpp" />
     <ClCompile Include="A02.cpp" />
     <ClCompile Include="A03.cpp" />
+    <ClCompile Include="A04.cpp" />
+    <ClCompile Include="A05.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="A01.h" />
@@ -22,6 +24,8 @@
     <ClInclude Include="Table.h" />
     <ClInclude Include="A02.h" />
     <ClInclude Include="A03.h" />
+    <ClInclude Include="A04.h" />
+    <ClInclude Include="A05.h" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Resources">

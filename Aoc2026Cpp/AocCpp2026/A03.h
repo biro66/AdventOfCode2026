@@ -9,7 +9,7 @@ public:
 private:
     AlgoType algoType;
 
-    vector<vector<char>>& table;
+    vector<vector<char>> table;
 
     int64_t nSum = 0;
 
