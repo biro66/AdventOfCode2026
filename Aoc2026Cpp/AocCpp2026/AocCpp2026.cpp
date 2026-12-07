@@ -7,6 +7,7 @@
 #include "A03.h"
 #include "A04.h"
 #include "A05.h"
+#include "A06.h"
 
 #pragma warning( disable:4505) // Unreferenced
 
@@ -90,6 +91,23 @@ static void R05(void)
     std::cout << std::format("034 Get() = {}\n\n", algo2.Get());
 }
 
+static void R06(void)
+{
+    //string content = GetResourceContent("data06Small.txt");
+    //string content = GetResourceContent("data06Test5x5.txt");
+    string content = GetResourceContent("data06Big.txt");
+    vector<string> lines = SplitString(content, "\n");
+    A06 algo1(A06::AlgoType::A, lines);
+    
+    //algo1.Calc();
+    std::cout << std::format("06A Get() = {}\n\n", algo1.Get());
+
+    A06 algo2(A06::AlgoType::B, lines);
+
+    algo2.Calc();
+    std::cout << std::format("06B Get() = {}\n\n", algo2.Get());
+}
+
 int main()
 {
     std::cout << std::format("Hello Aoc{}!\n\n", 2024);
@@ -100,7 +118,8 @@ int main()
         //R02();
         //R03();
         //R04();
-        R05();
+        //R05();
+        R06();
         std::cout << std::format("    finished! {}\n\n", clock.Ellapsed());
     }catch(...)
     {

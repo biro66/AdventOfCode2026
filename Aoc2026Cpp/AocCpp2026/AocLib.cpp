@@ -3,11 +3,12 @@
 
 #include "pch.h"
 
+#include "AocLib.h"
+
 #define MAX_PATH 260
 #include <direct.h>
 #include <stdio.h>
 #include <stdlib.h>
-
 
 Clock::Clock(void) 
 {
