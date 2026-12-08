@@ -128,18 +128,18 @@ static void R07(void)
 
 static void R08(void)
 {
-    string content = GetResourceContent("data01Small.txt");
-    //string content = GetResourceContent("data01Big.txt");
+    string content = GetResourceContent("data08Small.txt");
+    //string content = GetResourceContent("data08Big.txt");
     vector<string> lines = SplitString(content, "\n");
-    A01 algo1(A01::AlgoType::A, lines);
+    A08 algo1(A08::AlgoType::A, lines);
 
     algo1.Calc();
-    std::cout << std::format("01A Get() = {}\n\n", algo1.Get());
+    std::cout << std::format("08A Get() = {}\n\n", algo1.Get());
 
-    A01 algo2(A01::AlgoType::B, lines);
+    A08 algo2(A08::AlgoType::B, lines);
 
     algo2.Calc();
-    std::cout << std::format("01B Get() = {}\n\n", algo2.Get());
+    std::cout << std::format("08B Get() = {}\n\n", algo2.Get());
 }
 
 int main()

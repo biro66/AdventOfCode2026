@@ -9,7 +9,10 @@ public:
 private:
     AlgoType algoType;
 
-    map<int32_t, int32_t> counter;
+    string seed;
+	size_t start;
+	size_t length;
+    
     int64_t nSum = 0;
 
 public:
