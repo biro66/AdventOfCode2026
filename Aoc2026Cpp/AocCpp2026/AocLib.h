@@ -83,6 +83,21 @@ public:
         return Pos_t(r - a.r, c - a.c);
     }
     
+    [[maybe_unused]] void fromString(const std::string s)
+    {
+        extern vector<string> SplitString(string s, string delimiter, bool bKeepEmpty = true);
+
+		vector<string> v = SplitString(s, ",");
+		assert(v.size() == 2);
+		c = (int32_t)std::stoi(v[0]);
+		r = (int32_t)std::stoi(v[1]);
+	}
+
+	[[maybe_unused]] string toString(void) const
+	{
+		return std::format("{},{}", r, c);
+    }
+
     [[maybe_unused]] friend std::ostream& operator<<(std::ostream& os, const Pos_t& obj)
     {
         os << format("[{},{}]", obj.c, obj.r);

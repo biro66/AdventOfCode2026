@@ -8,6 +8,8 @@
 #include "A04.h"
 #include "A05.h"
 #include "A06.h"
+#include "A07.h"
+#include "A08.h"
 
 #pragma warning( disable:4505) // Unreferenced
 
@@ -108,6 +110,38 @@ static void R06(void)
     std::cout << std::format("06B Get() = {}\n\n", algo2.Get());
 }
 
+static void R07(void)
+{
+    //string content = GetResourceContent("data07Small.txt");
+    string content = GetResourceContent("data07Big.txt");
+    vector<string> lines = SplitString(content, "\n");
+    //A07 algo1(A07::AlgoType::A, lines);
+
+    //algo1.Calc();
+    //std::cout << std::format("07A Get() = {}\n\n", algo1.Get());
+
+    A07 algo2(A07::AlgoType::B, lines);
+
+    algo2.Calc();
+    std::cout << std::format("07B Get() = {}\n\n", algo2.Get());
+}
+
+static void R08(void)
+{
+    string content = GetResourceContent("data01Small.txt");
+    //string content = GetResourceContent("data01Big.txt");
+    vector<string> lines = SplitString(content, "\n");
+    A01 algo1(A01::AlgoType::A, lines);
+
+    algo1.Calc();
+    std::cout << std::format("01A Get() = {}\n\n", algo1.Get());
+
+    A01 algo2(A01::AlgoType::B, lines);
+
+    algo2.Calc();
+    std::cout << std::format("01B Get() = {}\n\n", algo2.Get());
+}
+
 int main()
 {
     std::cout << std::format("Hello Aoc{}!\n\n", 2024);
@@ -119,7 +153,9 @@ int main()
         //R03();
         //R04();
         //R05();
-        R06();
+        //R06();
+        //R07();
+        R08();
         std::cout << std::format("    finished! {}\n\n", clock.Ellapsed());
     }catch(...)
     {

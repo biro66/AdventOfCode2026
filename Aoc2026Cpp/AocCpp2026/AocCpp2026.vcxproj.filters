@@ -13,6 +13,8 @@
     <ClCompile Include="A04.cpp" />
     <ClCompile Include="A05.cpp" />
     <ClCompile Include="A06.cpp" />
+    <ClCompile Include="A07.cpp" />
+    <ClCompile Include="A08.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="A01.h" />
@@ -28,6 +30,8 @@
     <ClInclude Include="A04.h" />
     <ClInclude Include="A05.h" />
     <ClInclude Include="A06.h" />
+    <ClInclude Include="A07.h" />
+    <ClInclude Include="A08.h" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Resources">
