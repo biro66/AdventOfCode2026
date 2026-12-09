@@ -19,6 +19,7 @@
     <ClCompile Include="A06.cpp" />
     <ClCompile Include="A07.cpp" />
     <ClCompile Include="A08.cpp" />
+    <ClCompile Include="A09.cpp" />
     <ClCompile Include="Amatrix.cpp" />
     <ClCompile Include="AocCpp2026.cpp" />
     <ClCompile Include="AocLib.cpp">
@@ -43,6 +44,7 @@
     <ClInclude Include="A06.h" />
     <ClInclude Include="A07.h" />
     <ClInclude Include="A08.h" />
+    <ClInclude Include="A09.h" />
     <ClInclude Include="Amatrix.h" />
     <ClInclude Include="AocLib.h" />
     <ClInclude Include="Header.h" />

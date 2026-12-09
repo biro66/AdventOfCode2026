@@ -10,6 +10,7 @@
 #include "A06.h"
 #include "A07.h"
 #include "A08.h"
+#include "A09.h"
 
 #pragma warning( disable:4505) // Unreferenced
 
@@ -142,6 +143,23 @@ static void R08(void)
     std::cout << std::format("08B Get() = {}\n\n", algo2.Get());
 }
 
+static void R09(void)
+{
+    string content = GetResourceContent("data09Count.txt");
+    //string content = GetResourceContent("data09Small.txt");
+    //string content = GetResourceContent("data09Big.txt");
+    vector<vector<char>> table = FromContent(content);
+    A09 algo1(A09::AlgoType::A, table);
+
+    algo1.Calc();
+    std::cout << std::format("09A Get() = {}\n\n", algo1.Get());
+
+    A09 algo2(A09::AlgoType::B, table);
+
+    algo2.Calc();
+    std::cout << std::format("09B Get() = {}\n\n", algo2.Get());
+}
+
 int main()
 {
     std::cout << std::format("Hello Aoc{}!\n\n", 2024);
@@ -155,7 +173,8 @@ int main()
         //R05();
         //R06();
         //R07();
-        R08();
+        //R08();
+        R09();
         std::cout << std::format("    finished! {}\n\n", clock.Ellapsed());
     }catch(...)
     {
