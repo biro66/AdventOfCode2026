@@ -6,6 +6,8 @@ class A09
 public:
     enum class AlgoType : unsigned short { A, B };
 
+	enum class FreeDir : unsigned short { NoneDir = 0, TopDir = 1, RightDir = 2, BottomDir = 4, LeftDir = 8 };
+
 private:
     AlgoType algoType;
 
@@ -23,6 +25,10 @@ private:
     void CalcA(void);
     void CalcB(void);
 
+    uint8_t GetFreeDir(const Pos_t& pos) const;
+    static char GetChar(uint8_t dir);
+
+    size_t SimpleFill(void);
     void Count(void);
 };
 

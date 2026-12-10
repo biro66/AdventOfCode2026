@@ -11,6 +11,7 @@
 #include "A07.h"
 #include "A08.h"
 #include "A09.h"
+#include "A10.h"
 
 #pragma warning( disable:4505) // Unreferenced
 
@@ -145,8 +146,10 @@ static void R08(void)
 
 static void R09(void)
 {
-    string content = GetResourceContent("data09Count.txt");
-    //string content = GetResourceContent("data09Small.txt");
+    //string content = GetResourceContent("data09Count2.txt");
+    //string content = GetResourceContent("data09Smaller.txt");
+    string content = GetResourceContent("data09Small.txt");
+    //string content = GetResourceContent("data09Larger.txt");
     //string content = GetResourceContent("data09Big.txt");
     vector<vector<char>> table = FromContent(content);
     A09 algo1(A09::AlgoType::A, table);
@@ -158,6 +161,22 @@ static void R09(void)
 
     algo2.Calc();
     std::cout << std::format("09B Get() = {}\n\n", algo2.Get());
+}
+
+static void R10(void)
+{
+    string content = GetResourceContent("data10Small.txt");
+    //string content = GetResourceContent("data10Big.txt");
+    vector<string> lines = SplitString(content, "\n");
+    A10 algo1(A10::AlgoType::A, lines);
+
+    algo1.Calc();
+    std::cout << std::format("10A Get() = {}\n\n", algo1.Get());
+
+    A10 algo2(A10::AlgoType::B, lines);
+
+    algo2.Calc();
+    std::cout << std::format("10B Get() = {}\n\n", algo2.Get());
 }
 
 int main()
@@ -174,7 +193,8 @@ int main()
         //R06();
         //R07();
         //R08();
-        R09();
+        //R09();
+        R10();
         std::cout << std::format("    finished! {}\n\n", clock.Ellapsed());
     }catch(...)
     {
