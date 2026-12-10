@@ -1,5 +1,14 @@
 #pragma once
 
+#include "Table.h"
+
+class Table : public TableChar_t
+{
+public:
+    vector<Pos_t> vStart;
+    vector<Pos_t> vEnd;
+};
+
 
 class A10
 {
@@ -9,11 +18,11 @@ public:
 private:
     AlgoType algoType;
 
-    map<int32_t, int32_t> counter;
+    vector<Table> tables;
     int64_t nSum = 0;
 
 public:
-    A10(AlgoType at, vector<string>& lines_);
+    A10(AlgoType at, vector<string>& lines);
     void DisplayIt(void);
     void Calc(void);
     int64_t Get(void);
