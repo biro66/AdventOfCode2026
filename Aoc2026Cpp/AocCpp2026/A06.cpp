@@ -453,7 +453,6 @@ vector<A06::DistanceType> A06::getTopRow(const size_t n, const size_t m, int32_t
         }
 
         vTop.push_back((A06::DistanceType)vNext.front());
-        size_t sizeTmp = vTop.size();
         std::cout << std::format(".");
         assert(vTop.size() <= m);
     }
@@ -520,7 +519,7 @@ static bool calcError(const vector<Pos_t>& vPosFound, const vector<Pos_t>& vPos)
         vTmp.push_back(p);
 		err += (diff!=p);
     }
-    return err;
+    return err>0;
 }
 
 Pos_t A06::getPos(const Matrix<A06::DistanceType>& map)

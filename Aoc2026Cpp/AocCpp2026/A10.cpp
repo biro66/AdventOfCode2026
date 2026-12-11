@@ -1,7 +1,7 @@
 #include "pch.h"
 #include "A10.h"
 
-// 
+// A: 45408190464
 
 A10::A10(AlgoType at, vector<string>& lines) : algoType(at), nSum(0)
 {
@@ -74,10 +74,22 @@ void A10::Calc(void)
 
 void A10::CalcA(void)
 {
+    nSum = 1;
+    for (Table& table : tables)
+    {
+        size_t a = table.WalkA();
+        nSum *= a;
+    }
 }
 
 void A10::CalcB(void)
 {
+    nSum = 1;
+    for (Table& table : tables)
+    {
+        vector<string> vS = table.WalkB();
+        nSum *= 1;
+    }
 }
 
 int64_t A10::Get(void)
