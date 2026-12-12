@@ -12,6 +12,7 @@
 #include "A08.h"
 #include "A09.h"
 #include "A10.h"
+#include "A11.h"
 
 #pragma warning( disable:4505) // Unreferenced
 
@@ -179,6 +180,22 @@ static void R10(void)
     std::cout << std::format("10B Get() = {}\n\n", algo2.Get());
 }
 
+static void R11(void)
+{
+    //string content = GetResourceContent("data11Small.txt");
+    string content = GetResourceContent("data11Big.txt");
+    vector<string> lines = SplitString(content, "\n");
+    A11 algo1(A11::AlgoType::A, lines);
+
+    algo1.Calc();
+    std::cout << std::format("11A Get() = {}\n\n", algo1.Get());
+
+    A11 algo2(A11::AlgoType::B, lines);
+
+    algo2.Calc();
+    std::cout << std::format("11B Get() = {}\n\n", algo2.Get());
+}
+
 int main()
 {
     std::cout << std::format("Hello Aoc{}!\n\n", 2024);
@@ -194,7 +211,8 @@ int main()
         //R07();
         //R08();
         //R09();
-        R10();
+        //R10();
+        R11();
         std::cout << std::format("    finished! {}\n\n", clock.Ellapsed());
     }catch(...)
     {
