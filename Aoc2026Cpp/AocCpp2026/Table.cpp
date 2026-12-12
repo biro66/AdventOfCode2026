@@ -82,6 +82,21 @@ size_t TableChar_t::Count(char chCount) const
     return s;
 }
 
+void TableLabirint_t::AddFrame(void)
+{
+    vector<vector<char>> vv = Get();
+    vector<char> v(NC()+2, '#');
+
+    for (vector<char> &row : vv)
+    {
+        row.insert(row.begin(), '#');
+        row.push_back('#');
+    }
+    vv.insert(vv.begin(), v);
+    vv.push_back(v);
+    Set(vv);
+}
+
 #define GO_ON_BIGGER 5
 
 vector<RelPath> TableLabirint_t::Walk(Pos_t posStart, Pos_t dir, Pos_t posEnd_)

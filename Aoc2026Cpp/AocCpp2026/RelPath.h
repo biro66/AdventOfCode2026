@@ -20,6 +20,22 @@ public:
     {
         return dir == rp.dir && n == rp.n;
     }
+
+    static uint64_t Length(const vector<RelPath>& vRP)
+    {
+        uint64_t ret = 0;
+
+        for (const RelPath& rp : vRP)
+        {
+            ret += rp.n;
+        }
+        if (vRP.size() > 0)
+        {
+            ret--;
+        }
+        return ret;
+    }
+
 };
 
 

@@ -144,6 +144,7 @@ extern void Save(vector<int64_t>& v, const char* lpsz);
 
 extern int64_t GreaterCommmonDivisor(int64_t a, int64_t b);
 extern int64_t LeastCommonMultiple(vector<int64_t> v);
+extern vector<pair<int64_t,int64_t>> BaseFactor(int64_t a);
 
 void MergeIntervals(vector < pair<int64_t, int64_t>>& v);
 

@@ -558,6 +558,27 @@ int64_t LeastCommonMultiple(vector<int64_t> v)
     return ret;
 }
 
+vector<pair<int64_t, int64_t>> BaseFactor(int64_t a)
+{
+    vector<pair<int64_t, int64_t>> ret;
+
+	for (int64_t b = 2; b * b <= a; ++b)
+	{
+		if (a % b == 0)
+		{
+			int64_t n = 0;
+			while (a % b == 0)
+			{
+				a /= b;
+				++n;
+			}
+            ret.push_back({ b, n });
+        }
+	}
+    ret.push_back({ a, 1 });
+    return ret;
+};
+
 // https://www.geeksforgeeks.org/merging-intervals/
 static bool cmpIntervall(const pair<int64_t, int64_t> a, const pair<int64_t, int64_t> b) { return a.first < b.first; }
 

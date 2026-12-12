@@ -60,6 +60,8 @@ public:
     }
     size_t nRotate = 0;
 
+    void AddFrame(void);
+
     vector<RelPath> Walk(Pos_t posStart, Pos_t dir, Pos_t posEnd);
     vector<vector<RelPath>> WalkAll(Pos_t posStart, Pos_t dir, Pos_t posEnd);
     size_t GetScore(Pos_t posStart) const;
